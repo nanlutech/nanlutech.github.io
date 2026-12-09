@@ -1,0 +1,77 @@
+# ===== 系统垃圾文件 =====
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ===== 编辑器 / IDE =====
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# Cursor / Copilot 本地缓存
+.cursor/
+*.code-workspace
+
+# ===== 临时 / 日志文件 =====
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+*.cache
+.cache/
+
+# ===== 环境与密钥（绝对不要提交）=====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+!*.pub
+
+# ===== 依赖与构建产物（按需启用）=====
+# Node.js / 前端构建
+# node_modules/
+# dist/
+# build/
+# .next/
+# out/
+# .nuxt/
+# coverage/
+
+# Jekyll / GitHub Pages 构建
+# _site/
+# .jekyll-cache/
+# .jekyll-metadata
+# .sass-cache/
+
+# Hugo
+# public/
+# resources/
+# .hugo_build.lock
+
+# ===== 本地个人配置（不应进版本库）=====
+*.local
+*.local.*
+
+# ===== 原始高清素材（体积大，仅本地留存）=====
+# 页面实际引用 assets/images/ 下的压缩版，原图不提交
+assets/original/
