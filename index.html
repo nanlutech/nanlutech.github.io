@@ -3,452 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>南路科技 NanluTech</title>
-<meta name="description" content="南路科技 —— 专注于设备扫码与物联网解决方案。">
+<title>南路科技</title>
 <meta name="theme-color" content="#0060A0">
 
-<!-- 站点图标 -->
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest">
-
-<!-- 社交分享 -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="南路科技 NanluTech">
-<meta property="og:description" content="专注于设备扫码与物联网解决方案。">
-<meta property="og:image" content="https://nanlutech.github.io/assets/images/logo-horizontal.png">
-<meta property="og:url" content="https://nanlutech.github.io/">
-<meta name="twitter:card" content="summary_large_image">
 
 <style>
   :root {
     --brand: #0060A0;
-    --brand-light: #1a78b8;
-    --brand-dark: #004878;
     --ink: #0f1c26;
-    --ink-soft: #4a5c6b;
-    --ink-mute: #7a8b99;
     --bg: #ffffff;
-    --bg-soft: #f5f8fb;
     --line: #e3eaf1;
-    --radius: 14px;
-    --shadow: 0 1px 2px rgba(15,28,38,.06), 0 8px 24px rgba(15,28,38,.06);
-    --wrap: 1120px;
   }
 
   @media (prefers-color-scheme: dark) {
     :root {
       --ink: #eaf1f7;
-      --ink-soft: #a8bac8;
-      --ink-mute: #7d90a0;
       --bg: #0b1620;
-      --bg-soft: #101f2b;
       --line: #1d3242;
-      --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
     }
   }
 
   * { box-sizing: border-box; }
 
-  html { scroll-behavior: smooth; }
-
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-                 "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC",
-                 "Noto Sans CJK SC", sans-serif;
-    color: var(--ink);
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 32px 24px;
     background: var(--bg);
-    line-height: 1.7;
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+                 "Microsoft YaHei", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 
-  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
-
-  a { color: inherit; text-decoration: none; }
-
-  /* ---------- 页头 ---------- */
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    background: color-mix(in srgb, var(--bg) 82%, transparent);
-    backdrop-filter: saturate(180%) blur(14px);
-    border-bottom: 1px solid var(--line);
-  }
-
-  .nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 68px;
-    gap: 16px;
-  }
-
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: 700;
-    font-size: 17px;
-    letter-spacing: .3px;
-    white-space: nowrap;
-  }
-
-  .brand img { width: 30px; height: 30px; display: block; }
-
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 28px;
-    font-size: 15px;
-    color: var(--ink-soft);
-  }
-
-  .nav-links a { transition: color .18s; }
-  .nav-links a:hover { color: var(--brand); }
-
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 11px 22px;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: 600;
-    border: 1px solid transparent;
-    cursor: pointer;
-    transition: transform .16s, background .18s, border-color .18s, color .18s;
-  }
-
-  .btn-primary {
-    background: var(--brand);
-    color: #fff;
-    box-shadow: 0 4px 14px rgba(0,96,160,.28);
-  }
-  .btn-primary:hover { background: var(--brand-light); transform: translateY(-1px); }
-
-  .btn-ghost {
-    border-color: var(--line);
-    color: var(--ink);
-    background: transparent;
-  }
-  .btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
-
-  /* ---------- 首屏 ---------- */
-  .hero {
-    position: relative;
-    padding: 96px 0 104px;
-    overflow: hidden;
-  }
-
-  .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-      radial-gradient(680px 340px at 18% 0%, rgba(0,96,160,.10), transparent 70%),
-      radial-gradient(560px 300px at 88% 12%, rgba(26,120,184,.09), transparent 70%);
-    pointer-events: none;
-  }
-
-  .hero-inner { position: relative; max-width: 780px; }
-
-  .hero-logo {
-    width: min(420px, 78%);
+  .logo {
+    width: min(340px, 78vw);
     height: auto;
     display: block;
-    margin-bottom: 30px;
   }
 
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 6px 14px;
-    border-radius: 999px;
-    font-size: 13px;
+  .link {
+    display: inline-block;
+    padding: 13px 30px;
+    border-radius: 10px;
+    background: var(--brand);
+    color: #fff;
+    font-size: 16px;
     font-weight: 600;
-    letter-spacing: .4px;
-    color: var(--brand);
-    background: color-mix(in srgb, var(--brand) 10%, transparent);
-    border: 1px solid color-mix(in srgb, var(--brand) 22%, transparent);
-    margin-bottom: 22px;
+    text-decoration: none;
+    transition: opacity .18s;
   }
 
-  h1 {
-    font-size: clamp(30px, 5vw, 52px);
-    line-height: 1.18;
-    letter-spacing: -.5px;
-    margin: 0 0 20px;
-    font-weight: 800;
-  }
-
-  h1 .accent { color: var(--brand); }
-
-  .lead {
-    font-size: clamp(16px, 1.6vw, 19px);
-    color: var(--ink-soft);
-    margin: 0 0 36px;
-    max-width: 640px;
-  }
-
-  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-
-  /* ---------- 通用区块 ---------- */
-  section { padding: 88px 0; }
-
-  .section-head { max-width: 680px; margin-bottom: 52px; }
-
-  .section-title {
-    font-size: clamp(24px, 3vw, 34px);
-    line-height: 1.25;
-    letter-spacing: -.3px;
-    margin: 0 0 14px;
-    font-weight: 800;
-  }
-
-  .section-desc { color: var(--ink-soft); font-size: 16px; margin: 0; }
-
-  /* ---------- 卡片 ---------- */
-  .grid { display: grid; gap: 22px; }
-  .grid-3 { grid-template-columns: repeat(auto-fit, minmax(268px, 1fr)); }
-
-  .card {
-    background: var(--bg-soft);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 30px 28px;
-    transition: transform .2s, box-shadow .2s, border-color .2s;
-  }
-
-  .card:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow);
-    border-color: color-mix(in srgb, var(--brand) 35%, var(--line));
-  }
-
-  .card-icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 11px;
-    display: grid;
-    place-items: center;
-    background: color-mix(in srgb, var(--brand) 12%, transparent);
-    color: var(--brand);
-    margin-bottom: 18px;
-  }
-
-  .card-icon svg { width: 22px; height: 22px; }
-
-  .card h3 { font-size: 18px; margin: 0 0 10px; font-weight: 700; }
-
-  .card p { margin: 0; color: var(--ink-soft); font-size: 15px; }
-
-  /* ---------- 联系 ---------- */
-  .contact {
-    background: var(--bg-soft);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-
-  .contact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 32px;
-    margin-top: 8px;
-  }
-
-  .contact-item .label {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: var(--ink-mute);
-    margin-bottom: 8px;
-  }
-
-  .contact-item .value { font-size: 16px; font-weight: 600; }
-  .contact-item .value a:hover { color: var(--brand); }
-
-  /* ---------- 页脚 ---------- */
-  footer {
-    padding: 40px 0;
-    font-size: 14px;
-    color: var(--ink-mute);
-  }
-
-  .footer-inner {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-  }
-
-  .footer-brand { display: flex; align-items: center; gap: 10px; }
-  .footer-brand img { width: 24px; height: 24px; }
-
-  @media (max-width: 640px) {
-    .nav-links { display: none; }
-    .hero { padding: 68px 0 76px; }
-    section { padding: 64px 0; }
-  }
+  .link:hover { opacity: .85; }
 
   @media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; transition: none !important; }
-    html { scroll-behavior: auto; }
+    .link { transition: none; }
   }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <img src="assets/images/logo-icon.png" alt="南路科技">
-      <span>南路科技</span>
-    </a>
-    <nav class="nav-links">
-      <a href="#about">关于我们</a>
-      <a href="#services">服务能力</a>
-      <a href="#contact">联系方式</a>
-    </nav>
-    <a class="btn btn-primary" href="#contact">联系我们</a>
-  </div>
-</header>
+<picture>
+  <source srcset="assets/images/logo-horizontal.webp" type="image/webp">
+  <img class="logo" src="assets/images/logo-horizontal.png" alt="南路科技" width="1200" height="350">
+</picture>
 
-<main>
-
-  <div class="hero">
-    <div class="wrap hero-inner">
-      <picture>
-        <source srcset="assets/images/logo-horizontal.webp" type="image/webp">
-        <img class="hero-logo" src="assets/images/logo-horizontal.png" alt="南路科技 NanluTech" width="1200" height="350">
-      </picture>
-
-      <span class="eyebrow">NanluTech</span>
-
-      <h1>以技术为基，<br>构建<span class="accent">可靠的数字化解决方案</span></h1>
-
-      <p class="lead">
-        南路科技专注于设备扫码与物联网应用，为企业提供稳定、易用、可扩展的技术服务。
-      </p>
-
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#services">了解服务</a>
-        <a class="btn btn-ghost" href="#contact">取得联系</a>
-      </div>
-    </div>
-  </div>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">关于我们</h2>
-        <p class="section-desc">
-          南路科技致力于将技术转化为可落地的业务价值，从方案设计到系统交付，
-          我们关注每一个细节的可靠性与长期可维护性。
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">服务能力</h2>
-        <p class="section-desc">围绕设备扫码与数字化管理，提供端到端的解决方案。</p>
-      </div>
-
-      <div class="grid grid-3">
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="3" width="7" height="7" rx="1.5"/>
-              <rect x="14" y="3" width="7" height="7" rx="1.5"/>
-              <rect x="3" y="14" width="7" height="7" rx="1.5"/>
-              <path d="M14 14h3v3h-3zM20 14v3M14 20h3M20 20v.01"/>
-            </svg>
-          </div>
-          <h3>设备扫码系统</h3>
-          <p>支持多端扫码识别、批量录入与实时校验，帮助现场作业快速完成信息采集与归档。</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3v4M12 17v4M3 12h4M17 12h4"/>
-              <circle cx="12" cy="12" r="4"/>
-            </svg>
-          </div>
-          <h3>物联网接入</h3>
-          <p>设备数据统一接入与可视化监控，让运行状态、异常告警与历史记录一目了然。</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 7h16M4 12h10M4 17h7"/>
-              <circle cx="18" cy="16" r="3"/>
-            </svg>
-          </div>
-          <h3>定制化开发</h3>
-          <p>根据业务场景定制功能模块与工作流，交付结构清晰、易于长期维护的系统。</p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 class="section-title">联系我们</h2>
-        <p class="section-desc">期待与您沟通，了解您的业务需求。</p>
-      </div>
-
-      <!-- TODO: 以下联系方式请替换为真实信息 -->
-      <div class="contact-grid">
-        <div class="contact-item">
-          <div class="label">邮箱</div>
-          <div class="value"><a href="mailto:contact@example.com">contact@example.com</a></div>
-        </div>
-        <div class="contact-item">
-          <div class="label">电话</div>
-          <div class="value">+86 000 0000 0000</div>
-        </div>
-        <div class="contact-item">
-          <div class="label">地址</div>
-          <div class="value">中国 · 城市</div>
-        </div>
-        <div class="contact-item">
-          <div class="label">GitHub</div>
-          <div class="value"><a href="https://github.com/nanlutech" rel="noopener">github.com/nanlutech</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <div class="wrap footer-inner">
-    <div class="footer-brand">
-      <img src="assets/images/logo-icon.png" alt="">
-      <span>© <span id="year">2026</span> 南路科技 NanluTech</span>
-    </div>
-    <div>保留所有权利</div>
-  </div>
-</footer>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+<a class="link" href="https://nanlutech.github.io/qr-device-system/">设备扫码系统</a>
 
 </body>
 </html>
