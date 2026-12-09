@@ -1,0 +1,115 @@
+{
+  "brandColor": "#0D6EA1",
+  "sourceSize": [
+    2400,
+    699
+  ],
+  "measured": {
+    "中文字高": 348,
+    "英文字高": 47,
+    "标记尺寸": [
+      338,
+      699
+    ],
+    "竖条尺寸": [
+      66,
+      405
+    ],
+    "英文分块数": 15,
+    "行间空白带": [
+      501,
+      569
+    ]
+  },
+  "fidelity": [
+    {
+      "part": "标记",
+      "iou": 1.0
+    },
+    {
+      "part": "竖条",
+      "iou": 1.0
+    },
+    {
+      "part": "中文1",
+      "iou": 1.0
+    },
+    {
+      "part": "中文2",
+      "iou": 0.9157
+    },
+    {
+      "part": "中文3",
+      "iou": 1.0
+    },
+    {
+      "part": "中文4",
+      "iou": 1.0
+    }
+  ],
+  "svg": [
+    {
+      "file": "logo-horizontal.svg",
+      "viewBox": [
+        786.5,
+        299.7
+      ],
+      "subpaths": 35,
+      "kb": 47.0
+    },
+    {
+      "file": "logo-mark.svg",
+      "viewBox": [
+        196.4,
+        299.7
+      ],
+      "subpaths": 2,
+      "kb": 5.4
+    },
+    {
+      "file": "logo-wordmark.svg",
+      "viewBox": [
+        558.9,
+        233.7
+      ],
+      "subpaths": 32,
+      "kb": 37.7
+    },
+    {
+      "file": "logo-cn-only.svg",
+      "viewBox": [
+        558.9,
+        199.7
+      ],
+      "subpaths": 14,
+      "kb": 28.9
+    },
+    {
+      "file": "logo-stacked.svg",
+      "viewBox": [
+        558.9,
+        473.7
+      ],
+      "subpaths": 34,
+      "kb": 44.3
+    },
+    {
+      "file": "logo-horizontal-white.svg",
+      "viewBox": [
+        786.5,
+        299.7
+      ],
+      "subpaths": 35,
+      "kb": 46.9
+    },
+    {
+      "file": "logo-mark-white.svg",
+      "viewBox": [
+        196.4,
+        299.7
+      ],
+      "subpaths": 2,
+      "kb": 5.3
+    }
+  ]
+}

@@ -38,6 +38,8 @@ $RECYCLE.BIN/
 *.rej
 *.cache
 .cache/
+__pycache__/
+*.pyc
 
 # ===== 环境与密钥（绝对不要提交）=====
 .env
@@ -75,3 +77,6 @@ $RECYCLE.BIN/
 # ===== 原始高清素材（体积大，仅本地留存）=====
 # 页面实际引用 assets/images/ 下的压缩版，原图不提交
 assets/original/
+
+# ===== logo 预览/校验图（本地查看用，不进仓库）=====
+assets/logo/_preview/
